@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://spmos.ai/">
-    <img src="https://spmos.ai/orbit-mark-light.webp" alt="SPM orbit mark" width="88" />
+    <img src="https://raw.githubusercontent.com/VeridicalTech/.github/main/assets/veridicaltech-mark-adaptive-v2.png" alt="Veridical Tech mark" width="88" />
   </a>
   <h1>Veridical Tech</h1>
   <p><strong>SPM — StellarPath Memory Operating System</strong></p>
