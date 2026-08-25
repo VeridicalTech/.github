@@ -3,7 +3,7 @@
     <img src="https://raw.githubusercontent.com/VeridicalTech/.github/main/assets/veridicaltech-mark-adaptive-v2.png" alt="Veridical Tech mark" width="88" />
   </a>
   <h1>Veridical Tech</h1>
-  <p><strong>SPM — StellarPath Memory Operating System</strong></p>
+  <p><strong>SPMOS — StellarPath Memory Operating System</strong></p>
   <p>Governed long-term-memory infrastructure for AI agents.</p>
   <p>
     <a href="https://spmos.ai/">Website</a> ·
@@ -13,17 +13,18 @@
 </div>
 
 > [!IMPORTANT]
-> This organization profile describes the public identity and supported integration surfaces of SPM. It does not publish the source code for the hosted SPM service or SPM-Polaris.
+> This organization profile describes the public identity and supported integration surfaces of SPMOS. It does not publish the source code for the hosted SPM service or SPM-Polaris.
 
 ## Official identity
 
 | Entity | Canonical definition |
 |---|---|
-| **SPM** | **StellarPath Memory Operating System** — the product family for governed long-term memory infrastructure for AI agents. |
-| **SPMOS.ai** | The official website and canonical public source for the SPM product family. |
-| **SPM-Polaris** | The current production SPM product: a provider proxy with governed long-term memory for AI agents. |
+| **SPMOS** | **StellarPath Memory Operating System** — the governed long-term-memory system developed by Veridical Tech, Inc., and the master brand for its products, prototypes, and official surfaces. |
+| **SPM-Polaris** | The current production SPMOS product: a provider proxy with governed long-term memory for AI agents. |
+| **SPMOS.ai** | The official website and canonical public source of SPMOS. |
+| **SPM** | The approved short form of SPMOS, not a separate product or entity. |
 
-These names are related but not interchangeable. Use **SPM** for the product family, **SPM-Polaris** for the current production product, and **SPMOS.ai** for the official website.
+These names are related but not interchangeable. Use **SPMOS** for the master brand and system, **SPM-Polaris** for the current production product, **SPMOS.ai** for the official website, and **SPM** only as the approved short form.
 
 **Current production release:** SPM-Polaris V3.0.0
 
@@ -43,7 +44,7 @@ The public integration paths are:
 
 | Repository | Purpose |
 |---|---|
-| [**spmos-official**](https://github.com/VeridicalTech/spmos-official) | Official identity, citation, source map, multilingual facts, and machine-readable verification material for SPM, SPMOS.ai, and SPM-Polaris. |
+| [**spmos-official**](https://github.com/VeridicalTech/spmos-official) | Official identity, citation, source map, multilingual facts, and machine-readable verification material for SPMOS, SPMOS.ai, and SPM-Polaris. |
 | [**spm-local-proxy**](https://github.com/VeridicalTech/spm-local-proxy) | Open-source loopback-only proxy that keeps the upstream provider credential on the user's machine while using hosted SPM memory and deterministic context compression. |
 
 Only repositories intentionally made public by Veridical Tech are listed here. The presence of product documentation does not imply that the hosted service or SPM-Polaris is open source.
@@ -71,7 +72,7 @@ Public fact mirrors: [简体中文](https://github.com/VeridicalTech/spmos-offic
 
 ## Publisher
 
-SPM is developed by **Veridical Tech, Inc.**, a Delaware C corporation.
+SPMOS is developed by **Veridical Tech, Inc.**, a Delaware C corporation.
 
 - Website: [spmos.ai](https://spmos.ai/)
 - Documentation: [docs.spmos.ai](https://docs.spmos.ai/)
