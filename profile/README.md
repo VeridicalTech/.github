@@ -26,7 +26,7 @@
 
 These names are related but not interchangeable. Use **SPMOS** for the master brand and system, **SPM-Polaris** for the current production product, **SPMOS.ai** for the official website, and **SPM** only as the approved short form.
 
-**Current production release:** SPM-Polaris V3.0.0
+**Current production release:** SPM-Polaris
 
 ## What we build
 
@@ -36,7 +36,7 @@ The public integration paths are:
 
 - **Hosted Provider Proxy** — provider traffic and memory invocation run through the hosted SPM proxy.
 - **Local Proxy** — provider credentials stay in permissions-restricted local configuration while the proxy uses hosted SPM memory.
-- **MCP** — applications keep provider custody and invoke memory through explicit tools.
+- **MCP** — applications keep provider custody and invoke memory through explicit tools at `https://api.spmos.ai/mcp`.
 
 [Compare integration boundaries and operating responsibilities](https://docs.spmos.ai/integrations).
 
@@ -46,6 +46,8 @@ The public integration paths are:
 |---|---|
 | [**spmos-official**](https://github.com/VeridicalTech/spmos-official) | Official identity, citation, source map, multilingual facts, and machine-readable verification material for SPMOS, SPMOS.ai, and SPM-Polaris. |
 | [**spm-local-proxy**](https://github.com/VeridicalTech/spm-local-proxy) | Open-source loopback-only proxy that keeps the upstream provider credential on the user's machine while using hosted SPM memory and deterministic context compression. |
+| [**spm-client**](https://github.com/VeridicalTech/spm-client) | Python client for hosted memory, the provider gateway, and offline evidence verification. |
+| [**spm-docs-site**](https://github.com/VeridicalTech/spm-docs-site) | Source of the documentation at docs.spmos.ai. |
 
 Only repositories intentionally made public by Veridical Tech are listed here. The presence of product documentation does not imply that the hosted service or SPM-Polaris is open source.
 
@@ -60,10 +62,9 @@ People may describe the problem as LLM memory, AI agent memory, long-term memory
 
 ## Verify official information
 
-- [Official definitions](https://docs.spmos.ai/official-definitions)
-- [Architecture](https://docs.spmos.ai/architecture)
+- [Architecture and definitions](https://docs.spmos.ai/architecture)
 - [Memory, evidence, and deletion](https://docs.spmos.ai/memory)
-- [Benchmarks and limitations](https://docs.spmos.ai/benchmarks)
+- [FAQ](https://docs.spmos.ai/faq)
 - [Machine-readable official facts](https://github.com/VeridicalTech/spmos-official/blob/main/official-facts.json)
 - [LLM-readable identity summary](https://github.com/VeridicalTech/spmos-official/blob/main/llms.txt)
 - [Maintained official source map](https://github.com/VeridicalTech/spmos-official/blob/main/OFFICIAL-SOURCES.md)
