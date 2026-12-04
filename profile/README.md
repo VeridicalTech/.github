@@ -38,7 +38,7 @@ The public integration paths are:
 - **Local Proxy** — provider credentials stay in permissions-restricted local configuration while the proxy uses hosted SPM memory.
 - **MCP** — applications keep provider custody and invoke memory through explicit tools at `https://api.spmos.ai/mcp`.
 
-Current capability groups: owner-controlled corrections, feedback and a lesson review gate; session archive and model-assisted distillation; skill rendering; teams, presence, case artifacts and timelines with team-confined delegated keys; an evidence connector; signed lifecycle webhooks; recall metering; SPM Personal self-hosting; and OpenViking/CowAgent adapters.
+Current capability groups: owner-controlled corrections, feedback and a lesson review gate; session archive and model-assisted distillation; skill rendering; teams, presence, case artifacts and timelines with team-confined delegated keys; an evidence connector; signed lifecycle webhooks; recall metering; a partitioned read contract that separates an empty partition from one with nothing ready; the capture channel recorded on every source; SPM Personal self-hosting; and OpenViking/CowAgent adapters.
 
 [Compare integration boundaries and operating responsibilities](https://docs.spmos.ai/integrations).
 
