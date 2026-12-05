@@ -38,7 +38,7 @@ The public integration paths are:
 - **Local Proxy** — provider credentials stay in permissions-restricted local configuration while the proxy uses hosted SPM memory.
 - **MCP** — applications keep provider custody and invoke memory through explicit tools at `https://api.spmos.ai/mcp`.
 
-Current capability groups: owner-controlled corrections, feedback and a lesson review gate; session archive and model-assisted distillation; skill rendering; teams, presence, case artifacts and timelines with team-confined delegated keys; an evidence connector; signed lifecycle webhooks; recall metering; a partitioned read contract that separates an empty partition from one with nothing ready; the capture channel recorded on every source; SPM Personal self-hosting; and OpenViking/CowAgent adapters.
+Current capability groups: owner-controlled corrections, feedback and a lesson review gate; session archive and model-assisted distillation; skill rendering; teams (including team deletion), presence, case artifacts and timelines with team-confined delegated keys; an evidence connector; signed lifecycle webhooks; recall metering; an OAuth authorization-code flow with PKCE for clients that cannot hold an API key; a partitioned read contract that separates an empty partition from one with nothing ready; the capture channel recorded on every source; SPM Personal self-hosting; and OpenViking/CowAgent adapters.
 
 [Compare integration boundaries and operating responsibilities](https://docs.spmos.ai/integrations).
 
@@ -50,7 +50,7 @@ Current capability groups: owner-controlled corrections, feedback and a lesson r
 | [**spm-local-proxy**](https://github.com/VeridicalTech/spm-local-proxy) | Open-source loopback-only proxy that keeps the upstream provider credential on the user's machine while using hosted SPM memory and deterministic context compression. |
 | [**spm-client**](https://github.com/VeridicalTech/spm-client) | Python client for hosted memory, the provider gateway, and offline evidence verification. |
 | [**spm-docs-site**](https://github.com/VeridicalTech/spm-docs-site) | Source of the documentation at docs.spmos.ai. |
-| [**spm-mcp**](https://github.com/VeridicalTech/spm-mcp) | MCP package and local shim for the hosted memory tools, including the new lesson, session, skill and team tools. |
+| [**spm-mcp**](https://github.com/VeridicalTech/spm-mcp) | MCP package and local shim for the hosted memory tools, including the new lesson, session, skill and team tools, team deletion included. |
 | [**spm-lite**](https://github.com/VeridicalTech/spm-lite) | Self-hosted SPM Personal deployment assets: compose, migrations, installer and acceptance script. |
 
 Only repositories intentionally made public by Veridical Tech are listed here. The presence of product documentation does not imply that the hosted service or SPM-Polaris is open source.
